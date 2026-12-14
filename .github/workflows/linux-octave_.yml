@@ -14,6 +14,7 @@ jobs:
       DATA_FOLDER: ${DATA_FOLDER:-"$(pwd)"}
       LD_LIBRARY_PATH: $LD_LIBRARY_PATH:${{ github.workspace }}/lib:${{ github.workspace }}/blasfeo/lib
       ENV_RUN: true
+      TRAVIS_RUN: true
     steps:
       - uses: actions/checkout@v4
       - name: Install dependencies
