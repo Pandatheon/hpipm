@@ -8,6 +8,7 @@ jobs:
   windows-amd64-cmake-build:
     runs-on: windows-latest
     steps:
+      - uses: actions/checkout@v4
       - name: Build BLASFEO
         run: |
           git clone https://github.com/giaf/blasfeo
